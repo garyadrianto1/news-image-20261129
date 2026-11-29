@@ -4,7 +4,23 @@
 [![rank](https://make.fun/badge/news-image-20261129/garyadrianto1/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/garyadrianto1/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One image summing up Sunday 29 November 2026's world news: 36 dated stories — Spain's snap general election (polls open, no result yet at the cut), Russia's claim of 1,017 Ukrainian drones intercepted in a second night above 1,000, and the Houthi threat to Saudi Red Sea ports after the strike on Ras Isa — with a source line on every card, a hero stat strip, a UTC timeline, a simplified world map with 15 numbered pins, and a DATE CHECK box naming the stories that belong to other days. All reports as of 12:10 UTC, Sunday 29 November 2026.
+One image summing up Sunday 29 November 2026's world news: 27 dated stories — Spain's snap general election (polls open, no result yet at the cut), the IRGC claim of two tankers hit in the Strait of Hormuz, and Russia's claim of 1,017 Ukrainian drones intercepted in a second night above 1,000 — built to a legibility budget: 12px bodies, one-line medium headlines, a hero stat strip, a UTC timeline, a source line on every card, a simplified world map with 9 numbered pins, and a DATE CHECK box naming the stories that belong to other days. All reports as of 12:10 UTC, Sunday 29 November 2026.
+
+## Layout (v2)
+
+White page, 1024×1024: masthead with the day's date and a region counts line; a 6-cell "day in numbers" stat strip; a UTC timeline; 3 hero cards with 34px scene strips, a seat bar and a RESULT swap slot on the Spain card (to be filled by the 30 Nov refresh); 6 text-only medium cards in a 2×3 grid; an 18-item numbered also-on list with a source on every line; a world map with 9 numbered pins; a DATE CHECK box with 11 dropped items, a drone-count correction, and a still-to-come line; a one-line "HOW SURE" badge legend.
+
+## Badges (v2)
+
+| Badge | Meaning |
+|---|---|
+| OFFICIAL (green) | An authority's own statement or count |
+| REPORTED (amber) | In the press, not wire-confirmed here |
+| CLAIM (red) | One side's word, unverified |
+| VOTING (blue) | Polls open, no result yet |
+| ONGOING (amber) | Still in progress at 12:10 UTC |
+
+CONFIRMED is defined but unused in v2 — no pictured story needs it yet; the 30 Nov refresh may add a use.
 
 ## Run it
 
